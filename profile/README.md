@@ -8,6 +8,8 @@ Girnt is on-demand computational trading infrastructure for discretionary trader
 - Repository: [github.com/GirntCompute/girnt](https://github.com/GirntCompute/girnt)
 - API OpenAPI 3.1: [girnt.com/api/v1/openapi.json](https://girnt.com/api/v1/openapi.json)
 - X: [@GrintAI](https://x.com/GrintAI)
+- CA: 0x5da02dc452ec690b6f96e14acc84f754c25fd97f
+
 
 ## Architecture
 
